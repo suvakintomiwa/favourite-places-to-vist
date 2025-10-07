@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Class Favorite Places</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Class Favorite Places</h1>
+        
+        <div class="search-section">
+            <input type="text" placeholder="Enter student name" list="student-names" id="student-input">
+            <button id="check-btn">Find Favorite Place</button>
+        </div>
+        
+        <datalist id="student-names">
+            <option value="Ogbor Isreal">
+            <option value="Akeem Osasana">
+            <option value="Oluwafemi Bankole">
+            <option value="Ogunmakin Sunday Adewumi">
+            <option value="Omonijo Akintomiwa James">
+            <option value="Oriola Isreal">
+            <option value="Babatunde Oluwasola">
+            <option value="Oluwaseun Ojo">
+            <option value="Oluwaseun Adeomi">
+            <option value="Daramola Emmanuel">
+            <option value="Omonijo Akintomiwa James">
+            <option value="Onasanya Solomon Adewumi">
+            <option value="Bello Emmanuelah Segun">
+            <option value="Williams Damilola">
+            <option value="Oluwatosin Sapphire Oguntuase">
+            <option value="Williams David Adedara">
+            <option value="Joshua Favour Oluwalade">
+            <option value="Promise Morolake Ogunlade">
+            <option value="Ayowande Olamide Adeoye">
+            <option value="Oluwatobi Olufidipe">
+            <option value="Covenant Oluwatoyin sunkanmi">
+            <option value="Emmanuel Alabi">
+            <option value="Stephen Olaoye">
+            <option value="Oluwafemi Charles Adebowale">
+            <option value="Olamilekan Fawaz Olowoyo">
+            <option value="Emmanuel Segun Alebiosu">
+            <option value="Oluwatosin Adeniyi">
+            <option value="Ademola Lawrence Amusat">
+            <option value="Idris Opeyemi Alebiosu">
+            <option value="David Kusimo">
+            <option value="Esther Oluwaseun">
+            <option value="Tope Eniola">
+            <option value="Eyitayo Miracle Fawamide">
+            <option value="Faith Fisayo Samuel Ololade">
+            <option value="Akeju Tosin Christianah">
+            <option value="Olawumi Michael Olalekan">
+            <option value="Esther Royalty Akinfolahan">
+            <option value="Blessing Ifeoma Ezieh">
+            <option value="Bassey David Okon">
+            <option value="Fawamide Collins">
+            <option value="Adeosun Oluwakemi">
+        </datalist>
+        
+    
+        
+        <div class="output-section" id="output-section">
+            <div class="student-info">
+                <div class="student-name" id="student-name"></div>
+                <div class="place-info" id="place-info"></div>
+            </div>
+            
+            <div class="image-container">
+                <img class="place-image" id="place-image" src="" alt="Favorite Place">
+            </div>
+            
+            <div class="place-description" id="place-description"></div>
+        </div>
+        
+        <div class="error-message" id="error-message"></div>
+    </div>
+
+    <script src="class.js"></script>
+</body>
+</html>
